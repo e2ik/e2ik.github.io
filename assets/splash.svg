@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" shape-rendering="crispEdges">
+  <!-- synthwave pixel sky -->
+  <rect width="480" height="270" fill="#10152b"/>
+  <rect y="96" width="480" height="30" fill="#1a1f3d"/>
+  <rect y="126" width="480" height="22" fill="#3a2247"/>
+  <rect y="148" width="480" height="16" fill="#7a2f52"/>
+  <rect y="164" width="480" height="12" fill="#c65434"/>
+  <rect y="176" width="480" height="8" fill="#e8a13c"/>
+  <!-- stars -->
+  <g fill="#eaf2f6">
+    <rect x="24" y="18" width="2" height="2"/><rect x="88" y="42" width="2" height="2"/>
+    <rect x="150" y="12" width="2" height="2"/><rect x="210" y="56" width="2" height="2"/>
+    <rect x="268" y="26" width="2" height="2"/><rect x="330" y="48" width="2" height="2"/>
+    <rect x="398" y="16" width="2" height="2"/><rect x="452" y="60" width="2" height="2"/>
+    <rect x="60" y="80" width="2" height="2"/><rect x="180" y="88" width="2" height="2"/>
+    <rect x="300" y="76" width="2" height="2"/><rect x="430" y="92" width="2" height="2"/>
+  </g>
+  <g fill="#2ee6a8"><rect x="120" y="30" width="2" height="2"/><rect x="360" y="70" width="2" height="2"/></g>
+  <!-- pixel sun with scanline gaps -->
+  <g fill="#ff54ad">
+    <rect x="316" y="96" width="48" height="6"/><rect x="308" y="102" width="64" height="6"/>
+    <rect x="304" y="108" width="72" height="6"/><rect x="304" y="114" width="72" height="6"/>
+  </g>
+  <g fill="#e8a13c">
+    <rect x="304" y="120" width="72" height="6"/><rect x="308" y="126" width="64" height="6"/>
+    <rect x="316" y="132" width="48" height="6"/>
+  </g>
+  <!-- far mountains -->
+  <path fill="#16303a" d="M0 184 h24 v-10 h20 v-14 h24 v-8 h20 v12 h24 v-18 h28 v-10 h24 v16 h20 v-8 h28 v-14 h24 v10 h20 v-6 h28 v12 h24 v-10 h20 v8 h24 v-12 h28 v10 h20 v6 h48 V270 H0 Z"/>
+  <!-- near ridge -->
+  <path fill="#0b0e13" d="M0 210 h40 v-8 h32 v6 h40 v-10 h36 v8 h44 v-6 h40 v10 h36 v-8 h44 v6 h40 v-10 h36 v8 h52 V270 H0 Z"/>
+  <!-- ridge tufts -->
+  <g fill="#1d3a2a">
+    <rect x="60" y="204" width="4" height="6"/><rect x="150" y="200" width="4" height="6"/>
+    <rect x="260" y="206" width="4" height="6"/><rect x="380" y="202" width="4" height="6"/>
+  </g>
+  <!-- hero sprite, frame 0 at 4x -->
+  <svg x="86" y="146" width="128" height="128" viewBox="0 0 32 32" overflow="visible">
+    <image href="sprites/p_walk.png" x="0" y="0" width="768" height="192" style="image-rendering:pixelated"/>
+  </svg>
+  <!-- dither rows -->
+  <g fill="#0b0e13" opacity=".5">
+    <rect y="238" width="480" height="2"/><rect y="246" width="480" height="2"/><rect y="254" width="480" height="2"/>
+  </g>
+</svg>
