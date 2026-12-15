@@ -367,6 +367,33 @@ body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system
   .video-grid{gap:18px}
   footer{padding:22px 0}
 }
+
+  /* hero title glitch on hover: RGB-split slice jitter */
+  h1[data-hero-title]{position:relative}
+  h1[data-hero-title]::before,h1[data-hero-title]::after{content:"ERIK LIN";position:absolute;left:0;top:0;width:100%;opacity:0;pointer-events:none}
+  h1[data-hero-title]:hover::before{opacity:.9;color:var(--ink);animation:gl-a .5s steps(2,end) infinite;text-shadow:-3px 0 #ff3b5c,2px 0 #35f7dd}
+  h1[data-hero-title]:hover::after{opacity:.9;color:var(--ink);animation:gl-b .4s steps(2,end) infinite reverse;text-shadow:3px 0 #ff3b5c,-2px 0 #35f7dd}
+  h1[data-hero-title]:hover{animation:gl-jit .35s steps(2,end) infinite}
+  @keyframes gl-a{
+    0%{clip-path:inset(0 0 62% 0);transform:translate(-3px,-1px)}
+    25%{clip-path:inset(12% 0 40% 0);transform:translate(3px,1px)}
+    50%{clip-path:inset(48% 0 8% 0);transform:translate(-2px,0)}
+    75%{clip-path:inset(4% 0 78% 0);transform:translate(2px,-1px)}
+    100%{clip-path:inset(30% 0 34% 0);transform:translate(-3px,1px)}
+  }
+  @keyframes gl-b{
+    0%{clip-path:inset(58% 0 6% 0);transform:translate(3px,1px)}
+    25%{clip-path:inset(20% 0 55% 0);transform:translate(-3px,-1px)}
+    50%{clip-path:inset(70% 0 2% 0);transform:translate(2px,0)}
+    75%{clip-path:inset(38% 0 30% 0);transform:translate(-2px,1px)}
+    100%{clip-path:inset(8% 0 66% 0);transform:translate(3px,-1px)}
+  }
+  @keyframes gl-jit{
+    0%,100%{transform:translate(0,0) skewX(0)}
+    25%{transform:translate(-1px,1px) skewX(-1.5deg)}
+    50%{transform:translate(1px,-1px) skewX(1deg)}
+    75%{transform:translate(-1px,0) skewX(-.5deg)}
+  }
 </style>
 </head>
 <body class="no-js">
